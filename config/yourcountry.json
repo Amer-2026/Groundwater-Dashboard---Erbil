@@ -1,12 +1,12 @@
 {
-  "key": "palestine",
-  "name_en": "Palestine — Jericho",
-  "name_ar": "فلسطين — أريحا",
+  "key": "Iraq",
+  "name_en": "Erbil — Shemamuk",
+  "name_ar": "اربيل - شماموك",
   "flag": "",
-  "asset_path": "projects/steel-sonar-428908-v8/assets/GW_Analysis_Jericho",
-  "center_lat": 31.95,
-  "center_lon": 35.48,
+  "asset_path": "projects/ee-amerkhudhur1/assets/GW_Analysis_ERB",
+  "center_lat": 36.05,
+  "center_lon": 43.82,
   "zoom": 10,
-  "wapor_region_code": "PAL",
+  "wapor_region_code": "Iraq",
   "native_scale_m": 20
 }
