@@ -1,0 +1,12 @@
+{
+  "key": "palestine",
+  "name_en": "Palestine — Jericho",
+  "name_ar": "فلسطين — أريحا",
+  "flag": "",
+  "asset_path": "projects/steel-sonar-428908-v8/assets/GW_Analysis_Jericho",
+  "center_lat": 31.95,
+  "center_lon": 35.48,
+  "zoom": 10,
+  "wapor_region_code": "PAL",
+  "native_scale_m": 20
+}
